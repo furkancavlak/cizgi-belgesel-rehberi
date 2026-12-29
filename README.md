@@ -75,4 +75,4 @@ Tek başına bir ajan yapmadı. Biri kodu yazdı, biri yönetmen oldu, yedi ajan
 
 ## Lisans
 
-_Henüz seçilmedi._
+[MIT](LICENSE). Kullanabilir, değiştirebilir, kendi işine katabilirsin; lisans yazısını dosyada tutman yeter.

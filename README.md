@@ -2,7 +2,6 @@
 
 Video modeli kullanmadan çizgi belgesel yapmanın yolu. Resimleri yapay zekâ çizer, hareketi kod verir. Bu depo, 10 dakika 31 saniyelik bir belgeseli yaparken tuttuğumuz notların kısa hâli: ne yaptık, nerede yanıldık, hangi promptları yazdık.
 
-- **Belgesel:** [Five Days](https://youtu.be/niXX9QeuTCA) (İngilizce)
 - **Nasıl yaptığımızı anlattığım video:** [YouTube](https://youtu.be/5yfm_UBJgYA)
 
 ![Üstte düzgün kalem, altta lastik gibi bükülen kalem](ornek/onizleme.jpg)
